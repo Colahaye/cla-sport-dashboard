@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-11-28T13:47:19.000Z",
+  "last_updated": "2026-11-28T21:57:51.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -10752,7 +10752,7 @@ window.SPORT_DATA = {
       "sleep_secs": 35760,
       "sleep_h": 9.9,
       "sleep_score": 97.0,
-      "steps": 2561,
+      "steps": 6081,
       "hrv_ms": null,
       "ctl": 28.2,
       "atl": 44.4,
