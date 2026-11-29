@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-11-29T13:54:25.000Z",
+  "last_updated": "2026-11-29T21:58:56.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -6981,6 +6981,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Sortie qualité 1h45 : SS 3x12'"
+    },
+    {
+      "id": "2026-11-29-bike-indoor-i216243340",
+      "date": "2026-11-29",
+      "week_id": "2026-W48",
+      "sport": "bike",
+      "type": "indoor",
+      "type_log": "Velo",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Zwift - Intervals icu: Sortie longue Z2 2h (Zwift, météo)",
+      "intervals_id": "i216243340",
+      "intervals_url": "https://intervals.icu/activities/i216243340",
+      "planned": null,
+      "executed": {
+        "duration_min": 116,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 245,
+        "hr_avg": 138,
+        "hr_max": 158,
+        "tss": 79,
+        "distance_m": 55868,
+        "cadence": 91,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Sortie longue Z2 2h (Zwift, météo)"
     }
   ],
   "wellness": {
@@ -10767,11 +10809,11 @@ window.SPORT_DATA = {
       "sleep_secs": 25020,
       "sleep_h": 7.0,
       "sleep_score": 72.0,
-      "steps": 4081,
+      "steps": 5165,
       "hrv_ms": null,
-      "ctl": 30.3,
-      "atl": 54.0,
-      "tsb": -23.7,
+      "ctl": 29.4,
+      "atl": 49.0,
+      "tsb": -19.6,
       "soreness": null,
       "fatigue": null,
       "mood": null
