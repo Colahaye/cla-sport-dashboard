@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-02T06:24:21.000Z",
+  "last_updated": "2026-12-03T08:32:45.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7107,6 +7107,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Vorst - Course 25' continu + Renfo A"
+    },
+    {
+      "id": "2026-12-03-bike-indoor-i217656855",
+      "date": "2026-12-03",
+      "week_id": "2026-W49",
+      "sport": "bike",
+      "type": "indoor",
+      "type_log": "Velo",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Zwift - Intervals icu: Z2 + accélérations 60'",
+      "intervals_id": "i217656855",
+      "intervals_url": "https://intervals.icu/activities/i217656855",
+      "planned": null,
+      "executed": {
+        "duration_min": 60,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 127,
+        "hr_avg": 137,
+        "hr_max": 149,
+        "tss": 41,
+        "distance_m": 24802,
+        "cadence": 92,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Z2 + accélérations 60'"
     }
   ],
   "wellness": {
@@ -10938,11 +10980,26 @@ window.SPORT_DATA = {
       "sleep_secs": 25920,
       "sleep_h": 7.2,
       "sleep_score": 82.0,
-      "steps": 5607,
+      "steps": 10329,
       "hrv_ms": null,
       "ctl": 28.9,
       "atl": 40.1,
       "tsb": -11.2,
+      "soreness": null,
+      "fatigue": null,
+      "mood": null
+    },
+    "2026-12-03": {
+      "weight": 73.5,
+      "resting_hr": 56,
+      "sleep_secs": 24840,
+      "sleep_h": 6.9,
+      "sleep_score": 83.0,
+      "steps": 93,
+      "hrv_ms": null,
+      "ctl": 29.2,
+      "atl": 40.2,
+      "tsb": -11.0,
       "soreness": null,
       "fatigue": null,
       "mood": null
