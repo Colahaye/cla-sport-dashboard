@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-04T23:36:57.000Z",
+  "last_updated": "2026-12-05T13:56:36.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7149,6 +7149,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Z2 + accélérations 60'"
+    },
+    {
+      "id": "2026-12-05-bike-indoor-i218505541",
+      "date": "2026-12-05",
+      "week_id": "2026-W49",
+      "sport": "bike",
+      "type": "indoor",
+      "type_log": "Velo",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Zwift - Intervals icu: SS 2x20 Zwift ERG",
+      "intervals_id": "i218505541",
+      "intervals_url": "https://intervals.icu/activities/i218505541",
+      "planned": null,
+      "executed": {
+        "duration_min": 79,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 193,
+        "hr_avg": 150,
+        "hr_max": 167,
+        "tss": 80,
+        "distance_m": 42175,
+        "cadence": 93,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: SS 2x20 Zwift ERG"
     }
   ],
   "wellness": {
@@ -11006,15 +11048,30 @@ window.SPORT_DATA = {
     },
     "2026-12-04": {
       "weight": 74.0,
-      "resting_hr": 53,
+      "resting_hr": 51,
       "sleep_secs": 29040,
       "sleep_h": 8.1,
       "sleep_score": 85.0,
-      "steps": 4343,
+      "steps": 6119,
       "hrv_ms": null,
-      "ctl": 29.2,
-      "atl": 38.5,
-      "tsb": -9.3,
+      "ctl": 28.5,
+      "atl": 34.9,
+      "tsb": -6.4,
+      "soreness": null,
+      "fatigue": null,
+      "mood": null
+    },
+    "2026-12-05": {
+      "weight": null,
+      "resting_hr": 53,
+      "sleep_secs": 31380,
+      "sleep_h": 8.7,
+      "sleep_score": 83.0,
+      "steps": 54,
+      "hrv_ms": null,
+      "ctl": 30.1,
+      "atl": 43.0,
+      "tsb": -12.9,
       "soreness": null,
       "fatigue": null,
       "mood": null
