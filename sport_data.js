@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-06T03:38:15.000Z",
+  "last_updated": "2026-12-06T14:06:05.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7233,6 +7233,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Vorst - Course facile 20' avec un ami (~"
+    },
+    {
+      "id": "2026-12-06-bike-endurance-i218995169",
+      "date": "2026-12-06",
+      "week_id": "2026-W49",
+      "sport": "bike",
+      "type": "endurance",
+      "type_log": "Velo",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Cyclisme",
+      "intervals_id": "i218995169",
+      "intervals_url": "https://intervals.icu/activities/i218995169",
+      "planned": null,
+      "executed": {
+        "duration_min": 175,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 348,
+        "hr_avg": 133,
+        "hr_max": 161,
+        "tss": 127,
+        "distance_m": 75587,
+        "cadence": 88,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Cyclisme"
     }
   ],
   "wellness": {
@@ -11120,15 +11162,15 @@ window.SPORT_DATA = {
     },
     "2026-12-06": {
       "weight": null,
-      "resting_hr": null,
-      "sleep_secs": null,
-      "sleep_h": null,
-      "sleep_score": null,
-      "steps": null,
+      "resting_hr": 56,
+      "sleep_secs": 25920,
+      "sleep_h": 7.2,
+      "sleep_score": 85.0,
+      "steps": 23,
       "hrv_ms": null,
       "ctl": 32.4,
-      "atl": 54.1,
-      "tsb": -21.7,
+      "atl": 54.2,
+      "tsb": -21.8,
       "soreness": null,
       "fatigue": null,
       "mood": null
