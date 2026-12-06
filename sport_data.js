@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-05T22:06:14.000Z",
+  "last_updated": "2026-12-06T03:38:15.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7191,6 +7191,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: SS 2x20 Zwift ERG"
+    },
+    {
+      "id": "2026-12-05-run-easy-i218837413",
+      "date": "2026-12-05",
+      "week_id": "2026-W49",
+      "sport": "run",
+      "type": "easy",
+      "type_log": "Course a pied",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Vorst - Course facile 20' avec un ami (~",
+      "intervals_id": "i218837413",
+      "intervals_url": "https://intervals.icu/activities/i218837413",
+      "planned": null,
+      "executed": {
+        "duration_min": 25,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 62,
+        "hr_avg": 132,
+        "hr_max": 150,
+        "tss": 16,
+        "distance_m": 4035,
+        "cadence": 80,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Vorst - Course facile 20' avec un ami (~"
     }
   ],
   "wellness": {
@@ -11072,6 +11114,21 @@ window.SPORT_DATA = {
       "ctl": 30.1,
       "atl": 43.0,
       "tsb": -12.9,
+      "soreness": null,
+      "fatigue": null,
+      "mood": null
+    },
+    "2026-12-06": {
+      "weight": null,
+      "resting_hr": null,
+      "sleep_secs": null,
+      "sleep_h": null,
+      "sleep_score": null,
+      "steps": null,
+      "hrv_ms": null,
+      "ctl": 32.4,
+      "atl": 54.1,
+      "tsb": -21.7,
       "soreness": null,
       "fatigue": null,
       "mood": null
