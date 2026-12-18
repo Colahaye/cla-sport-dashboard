@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-18T01:52:55.000Z",
+  "last_updated": "2026-12-18T10:53:48.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7401,6 +7401,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Z2 1h30 Zwift (lendemain du test)"
+    },
+    {
+      "id": "2026-12-18-run-easy-i224310253",
+      "date": "2026-12-18",
+      "week_id": "2026-W51",
+      "sport": "run",
+      "type": "easy",
+      "type_log": "Course a pied",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Vorst - Course 25' + renfo minimal",
+      "intervals_id": "i224310253",
+      "intervals_url": "https://intervals.icu/activities/i224310253",
+      "planned": null,
+      "executed": {
+        "duration_min": 32,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 84,
+        "hr_avg": 134,
+        "hr_max": 157,
+        "tss": 22,
+        "distance_m": 5582,
+        "cadence": 77,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Vorst - Course 25' + renfo minimal"
     }
   ],
   "wellness": {
@@ -11468,15 +11510,15 @@ window.SPORT_DATA = {
     },
     "2026-12-18": {
       "weight": null,
-      "resting_hr": null,
-      "sleep_secs": null,
-      "sleep_h": null,
-      "sleep_score": null,
-      "steps": null,
+      "resting_hr": 56,
+      "sleep_secs": 28800,
+      "sleep_h": 8.0,
+      "sleep_score": 84.0,
+      "steps": 5818,
       "hrv_ms": null,
-      "ctl": 28.9,
-      "atl": 24.0,
-      "tsb": 4.9,
+      "ctl": 28.8,
+      "atl": 23.6,
+      "tsb": 5.3,
       "soreness": null,
       "fatigue": null,
       "mood": null
