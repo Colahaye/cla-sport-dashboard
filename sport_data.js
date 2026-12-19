@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-19T15:39:18.000Z",
+  "last_updated": "2026-12-19T19:59:44.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7443,6 +7443,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Vorst - Course 25' + renfo minimal"
+    },
+    {
+      "id": "2026-12-19-bike-indoor-i224999040",
+      "date": "2026-12-19",
+      "week_id": "2026-W51",
+      "sport": "bike",
+      "type": "indoor",
+      "type_log": "Velo",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Zwift - Intervals icu: Sortie qualité 1h45 : SS 3x15'",
+      "intervals_id": "i224999040",
+      "intervals_url": "https://intervals.icu/activities/i224999040",
+      "planned": null,
+      "executed": {
+        "duration_min": 81,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 223,
+        "hr_avg": 158,
+        "hr_max": 177,
+        "tss": 89,
+        "distance_m": 44042,
+        "cadence": 90,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Sortie qualité 1h45 : SS 3x15'"
     }
   ],
   "wellness": {
@@ -11529,11 +11571,11 @@ window.SPORT_DATA = {
       "sleep_secs": 33660,
       "sleep_h": 9.3,
       "sleep_score": 79.0,
-      "steps": 3296,
+      "steps": 9199,
       "hrv_ms": null,
-      "ctl": 30.6,
-      "atl": 34.5,
-      "tsb": -3.9,
+      "ctl": 30.2,
+      "atl": 32.3,
+      "tsb": -2.0,
       "soreness": null,
       "fatigue": null,
       "mood": null
