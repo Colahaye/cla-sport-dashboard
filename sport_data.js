@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-19T23:40:02.000Z",
+  "last_updated": "2026-12-20T10:30:58.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7485,6 +7485,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Sortie qualité 1h45 : SS 3x15'"
+    },
+    {
+      "id": "2026-12-20-bike-endurance-i225227232",
+      "date": "2026-12-20",
+      "week_id": "2026-W51",
+      "sport": "bike",
+      "type": "endurance",
+      "type_log": "Velo",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Cyclisme",
+      "intervals_id": "i225227232",
+      "intervals_url": "https://intervals.icu/activities/i225227232",
+      "planned": null,
+      "executed": {
+        "duration_min": 130,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 385,
+        "hr_avg": 148,
+        "hr_max": 168,
+        "tss": 64,
+        "distance_m": 60255,
+        "cadence": 75,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Cyclisme"
     }
   ],
   "wellness": {
@@ -11571,11 +11613,26 @@ window.SPORT_DATA = {
       "sleep_secs": 33660,
       "sleep_h": 9.3,
       "sleep_score": 79.0,
-      "steps": 9199,
+      "steps": 10806,
       "hrv_ms": null,
       "ctl": 30.2,
       "atl": 32.3,
       "tsb": -2.0,
+      "soreness": null,
+      "fatigue": null,
+      "mood": null
+    },
+    "2026-12-20": {
+      "weight": null,
+      "resting_hr": 59,
+      "sleep_secs": 25440,
+      "sleep_h": 7.1,
+      "sleep_score": 53.0,
+      "steps": 213,
+      "hrv_ms": null,
+      "ctl": 31.0,
+      "atl": 36.5,
+      "tsb": -5.5,
       "soreness": null,
       "fatigue": null,
       "mood": null
