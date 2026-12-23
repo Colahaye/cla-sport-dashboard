@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-23T00:55:09.000Z",
+  "last_updated": "2026-12-23T11:56:29.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7527,6 +7527,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Cyclisme"
+    },
+    {
+      "id": "2026-12-23-run-easy-i226695607",
+      "date": "2026-12-23",
+      "week_id": "2026-W52",
+      "sport": "run",
+      "type": "easy",
+      "type_log": "Course a pied",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Vorst - Course 30' avec lignes droites +",
+      "intervals_id": "i226695607",
+      "intervals_url": "https://intervals.icu/activities/i226695607",
+      "planned": null,
+      "executed": {
+        "duration_min": 34,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 92,
+        "hr_avg": 142,
+        "hr_max": 171,
+        "tss": 28,
+        "distance_m": 6149,
+        "cadence": 80,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Vorst - Course 30' avec lignes droites +"
     }
   ],
   "wellness": {
@@ -11658,26 +11700,26 @@ window.SPORT_DATA = {
       "sleep_secs": 30492,
       "sleep_h": 8.5,
       "sleep_score": 89.0,
-      "steps": 5416,
+      "steps": 5522,
       "hrv_ms": null,
-      "ctl": 31.3,
-      "atl": 37.3,
-      "tsb": -5.9,
+      "ctl": 29.6,
+      "atl": 27.4,
+      "tsb": 2.2,
       "soreness": null,
       "fatigue": null,
       "mood": null
     },
     "2026-12-23": {
       "weight": null,
-      "resting_hr": null,
-      "sleep_secs": null,
-      "sleep_h": null,
-      "sleep_score": null,
-      "steps": null,
+      "resting_hr": 61,
+      "sleep_secs": 22260,
+      "sleep_h": 6.2,
+      "sleep_score": 72.0,
+      "steps": 5329,
       "hrv_ms": null,
-      "ctl": 31.3,
-      "atl": 36.0,
-      "tsb": -4.8,
+      "ctl": 29.6,
+      "atl": 27.5,
+      "tsb": 2.1,
       "soreness": null,
       "fatigue": null,
       "mood": null
