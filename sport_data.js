@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-27T11:30:56.000Z",
+  "last_updated": "2026-12-27T18:18:17.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
@@ -7653,6 +7653,48 @@ window.SPORT_DATA = {
         }
       },
       "notes": "Importe depuis Intervals.icu -- Zwift - Intervals icu: Sortie qualité 1h20 : seuil 3x10'"
+    },
+    {
+      "id": "2026-12-27-bike-endurance-i228511796",
+      "date": "2026-12-27",
+      "week_id": "2026-W52",
+      "sport": "bike",
+      "type": "endurance",
+      "type_log": "Velo",
+      "status": "done",
+      "source": "intervals_icu",
+      "strava_activity_name": "Cyclisme",
+      "intervals_id": "i228511796",
+      "intervals_url": "https://intervals.icu/activities/i228511796",
+      "planned": null,
+      "executed": {
+        "duration_min": 164,
+        "np_w": null,
+        "avg_w": null,
+        "kj": 534,
+        "hr_avg": 146,
+        "hr_max": 172,
+        "tss": 133,
+        "distance_m": 74753,
+        "cadence": 8,
+        "subjective": {
+          "rpe": null,
+          "feel": null,
+          "legs": null,
+          "mental": null,
+          "knee_0_3": null,
+          "ankle_0_3": null
+        },
+        "recovery": {
+          "sleep_raw": null,
+          "hrv_ms": null,
+          "body_battery": null
+        },
+        "nutrition": {
+          "carbs_g": null
+        }
+      },
+      "notes": "Importe depuis Intervals.icu -- Cyclisme"
     }
   ],
   "wellness": {
@@ -11861,9 +11903,9 @@ window.SPORT_DATA = {
       "sleep_score": 57.0,
       "steps": 264,
       "hrv_ms": null,
-      "ctl": 33.1,
-      "atl": 47.7,
-      "tsb": -14.6,
+      "ctl": 33.0,
+      "atl": 47.2,
+      "tsb": -14.2,
       "soreness": null,
       "fatigue": null,
       "mood": null
