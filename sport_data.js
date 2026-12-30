@@ -5,7 +5,7 @@
 
 window.SPORT_DATA = {
   "schema_version": "1.0",
-  "last_updated": "2026-12-30T12:27:24.000Z",
+  "last_updated": "2026-12-30T19:59:22.000Z",
   "athlete": {
     "name": "CLA",
     "full_name": "Corto Lahaye",
